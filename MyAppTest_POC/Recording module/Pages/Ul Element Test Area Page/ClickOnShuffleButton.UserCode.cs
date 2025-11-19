@@ -20,9 +20,9 @@ using Ranorex.Core;
 using Ranorex.Core.Repository;
 using Ranorex.Core.Testing;
 
-namespace MyAppTest_POC
+namespace MyAppTest_POC.Recording_module.Pages.Ul_Element_Test_Area_Page
 {
-    public partial class CloseAUT
+    public partial class ClickOnShuffleButton
     {
         /// <summary>
         /// This method gets called right after the recording has been started.
@@ -31,6 +31,12 @@ namespace MyAppTest_POC
         private void Init()
         {
             // Your recording specific initialization code goes here.
+        }
+
+        public void Mouse_Click_shuffleBtn(RepoItemInfo buttonInfo)
+        {
+            Report.Log(ReportLevel.Info, "Mouse", "Mouse Left Click item 'buttonInfo' at 25;9.", buttonInfo);
+            buttonInfo.FindAdapter<Button>().Click("25;9");
         }
 
     }

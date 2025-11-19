@@ -20,7 +20,7 @@ using Ranorex.Core;
 using Ranorex.Core.Testing;
 using Ranorex.Core.Repository;
 
-namespace MyAppTest_POC
+namespace MyAppTest_POC.Recording_module.Pages.Ul_Element_Test_Area_Page
 {
 #pragma warning disable 0436 //(CS0436) The type 'type' in 'assembly' conflicts with the imported type 'type2' in 'assembly'. Using the type defined in 'assembly'.
     /// <summary>
@@ -30,9 +30,9 @@ namespace MyAppTest_POC
     public partial class ClickOnShuffleButton : ITestModule
     {
         /// <summary>
-        /// Holds an instance of the MyAppTest_POCRepository repository.
+        /// Holds an instance of the global::MyAppTest_POC.MyAppTest_POCRepository repository.
         /// </summary>
-        public static MyAppTest_POCRepository repo = MyAppTest_POCRepository.Instance;
+        public static global::MyAppTest_POC.MyAppTest_POCRepository repo = global::MyAppTest_POC.MyAppTest_POCRepository.Instance;
 
         static ClickOnShuffleButton instance = new ClickOnShuffleButton();
 

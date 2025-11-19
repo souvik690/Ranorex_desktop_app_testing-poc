@@ -125,30 +125,6 @@
     <Compile Include="AssemblyInfo.cs">
       <id>1470dce3-64a1-4cce-b0d2-44be9b98667b</id>
     </Compile>
-    <Compile Include="ClickOnShuffleButton.cs">
-      <BoundTo>63ec43dc-85b7-4491-a500-2a1110cb7712</BoundTo>
-      <DependentUpon>ClickOnShuffleButton.rxrec</DependentUpon>
-      <RecorderCode>true</RecorderCode>
-      <id>f38e9ed5-8048-4afd-bd70-5c99d9754692</id>
-    </Compile>
-    <Compile Include="ClickOnShuffleButton.UserCode.cs">
-      <BoundTo>63ec43dc-85b7-4491-a500-2a1110cb7712</BoundTo>
-      <DependentUpon>ClickOnShuffleButton.rxrec</DependentUpon>
-      <UserCode>true</UserCode>
-      <id>b78db230-c459-4305-b5f6-67ef1563292b</id>
-    </Compile>
-    <Compile Include="CloseAUT.cs">
-      <BoundTo>75044166-2c08-492f-8caa-0585c45e3d86</BoundTo>
-      <DependentUpon>CloseAUT.rxrec</DependentUpon>
-      <RecorderCode>true</RecorderCode>
-      <id>960db1ab-d0d4-4b0e-b500-7b9842cb211e</id>
-    </Compile>
-    <Compile Include="CloseAUT.UserCode.cs">
-      <BoundTo>75044166-2c08-492f-8caa-0585c45e3d86</BoundTo>
-      <DependentUpon>CloseAUT.rxrec</DependentUpon>
-      <UserCode>true</UserCode>
-      <id>7330ff12-a8e2-4b97-9e42-999482a2c7f3</id>
-    </Compile>
     <Compile Include="Recording module\Pages\Image Based Automation Page\click_on_show_Imaged_checkbox.cs">
       <DependentUpon>click_on_show_Imaged_checkbox.rxrec</DependentUpon>
       <RecorderCode>true</RecorderCode>
@@ -329,6 +305,18 @@
       <UserCode>true</UserCode>
       <id>6effd151-c335-4665-8524-f5d65cb387b3</id>
     </Compile>
+    <Compile Include="Recording module\Pages\Ul Element Test Area Page\ClickOnShuffleButton.cs">
+      <DependentUpon>ClickOnShuffleButton.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>f38e9ed5-8048-4afd-bd70-5c99d9754692</id>
+      <BoundTo>63ec43dc-85b7-4491-a500-2a1110cb7712</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Pages\Ul Element Test Area Page\ClickOnShuffleButton.UserCode.cs">
+      <DependentUpon>ClickOnShuffleButton.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>b78db230-c459-4305-b5f6-67ef1563292b</id>
+      <BoundTo>63ec43dc-85b7-4491-a500-2a1110cb7712</BoundTo>
+    </Compile>
     <Compile Include="Recording module\Pages\Ul Element Test Area Page\get_the_name_after_shuffle.cs">
       <DependentUpon>Get_the_name_after_shuffle.rxrec</DependentUpon>
       <RecorderCode>true</RecorderCode>
@@ -506,32 +494,10 @@
       <UserCode>true</UserCode>
       <id>aa639e9f-80ff-40b7-b0e9-3a8aa99f88fc</id>
     </Compile>
-    <Compile Include="TestDataBasePage.cs">
-      <BoundTo>43d2c763-c909-42f5-8ee1-485f4f845559</BoundTo>
-      <DependentUpon>TestDataBasePage.rxrec</DependentUpon>
-      <RecorderCode>true</RecorderCode>
-      <id>179f67fc-353a-4913-a3e9-2236d3bc6378</id>
-    </Compile>
-    <Compile Include="TestDataBasePage.UserCode.cs">
-      <BoundTo>43d2c763-c909-42f5-8ee1-485f4f845559</BoundTo>
-      <DependentUpon>TestDataBasePage.rxrec</DependentUpon>
-      <UserCode>true</UserCode>
-      <id>f71cf21a-2d55-4913-91c0-49e98e711b7b</id>
-    </Compile>
   </ItemGroup>
   <ItemGroup>
     <None Include="app.config">
       <id>dbdabbe2-cfa6-4a5c-9603-cca4cf280fcc</id>
-    </None>
-    <None Include="ClickOnShuffleButton.rxrec">
-      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
-      <id>63ec43dc-85b7-4491-a500-2a1110cb7712</id>
-      <recordtableid>fc920b82-ea4f-4828-8c1a-16733ce9ccd5</recordtableid>
-    </None>
-    <None Include="CloseAUT.rxrec">
-      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
-      <id>75044166-2c08-492f-8caa-0585c45e3d86</id>
-      <recordtableid>8fcb682f-43af-4720-9e2c-3da691658ab1</recordtableid>
     </None>
     <Content Include="MyAppTest_POC.rxsqc">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
@@ -611,6 +577,11 @@
       <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
       <id>23eedbe5-61ab-41cf-be2e-3f04b1a6033d</id>
       <recordtableid>c2bdfa18-d667-4c43-bff4-d31d0d0d19db</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Ul Element Test Area Page\ClickOnShuffleButton.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>63ec43dc-85b7-4491-a500-2a1110cb7712</id>
+      <recordtableid>fc920b82-ea4f-4828-8c1a-16733ce9ccd5</recordtableid>
     </None>
     <None Include="Recording module\Pages\Ul Element Test Area Page\Get_the_name_after_shuffle.rxrec">
       <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
@@ -699,11 +670,6 @@
       <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
       <id>810c5d2f-ff0d-4966-9171-9d02802b3845</id>
       <recordtableid>ffd276d5-ee37-4193-9259-d3da18d4be9c</recordtableid>
-    </None>
-    <None Include="TestDataBasePage.rxrec">
-      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
-      <id>43d2c763-c909-42f5-8ee1-485f4f845559</id>
-      <recordtableid>51219bfe-a43a-4912-b236-f23c16f05803</recordtableid>
     </None>
   </ItemGroup>
   <ItemGroup>

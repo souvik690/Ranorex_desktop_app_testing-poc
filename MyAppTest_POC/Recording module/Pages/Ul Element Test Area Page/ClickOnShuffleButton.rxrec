@@ -20,7 +20,7 @@ mode="Global">
 	</useDefaultItemLogging>
 	<codegen
 	classname="ClickOnShuffleButton"
-	namespace="MyAppTest_POC">
+	namespace="MyAppTest_POC.Recording_module.Pages.Ul_Element_Test_Area_Page">
 	</codegen>
 	<variables>
 	</variables>
@@ -30,7 +30,7 @@ mode="Global">
 		enabled="True"
 		isexternaltestmethod="False"
 		methodname="Mouse_Click_shuffleBtn"
-		namespace="MyAppTest_POC"
+		namespace="MyAppTest_POC.Recording_module.Pages.Ul_Element_Test_Area_Page"
 		optional="False">
 			<comment>
 			</comment>
@@ -62,7 +62,7 @@ mode="Global">
 	<repository
 	id="40cfe486-6299-4df9-b31c-bf7e27c698e1"
 	name="MyAppTest_POCRepository"
-	relativepath="MyAppTest_POCRepository.rxrep">
+	relativepath="..\..\..\MyAppTest_POCRepository.rxrep">
 		<codegen
 		classname="MyAppTest_POCRepository"
 		namespace="MyAppTest_POC">
