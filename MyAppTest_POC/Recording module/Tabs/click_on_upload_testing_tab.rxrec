@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="9123f10d-0484-4278-b7c0-0e3b1eeec759"
+mode="Global">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="click_on_upload_testing_tab"
+	namespace="MyAppTest_POC.Recording_module.Tabs">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<userrecorditem
+		classname="click_on_upload_testing_tab"
+		enabled="True"
+		isexternaltestmethod="False"
+		methodname="Mouse_Click_UploadTesting"
+		namespace="MyAppTest_POC.Recording_module.Tabs"
+		optional="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<arguments
+			id="9b377cda-6109-493e-83e9-19c4471e8759">
+				<argument
+				argname="tabpageInfo"
+				id="58379989-eff7-439b-a178-5cf42fcaeb65">
+					<argvaluetype>
+						Ranorex.Core.Repository.RepoItemInfo, Ranorex.Core, Culture=neutral
+					</argvaluetype>
+					<argvalue>
+					</argvalue>
+					<info
+					id="87d01db7-da89-4241-8bf1-904ff3e01f59"
+					sourcename="ItemRecorderEditor">
+						<path>
+							/form[@controlname='RxMainFrame']/?/?/tabpage[@accessiblename='Upload testing']
+						</path>
+						<robustPath>
+						</robustPath>
+					</info>
+				</argument>
+			</arguments>
+		</userrecorditem>
+	</recorditems>
+	<repository
+	id="40cfe486-6299-4df9-b31c-bf7e27c698e1"
+	name="MyAppTest_POCRepository"
+	relativepath="..\..\MyAppTest_POCRepository.rxrep">
+		<codegen
+		classname="MyAppTest_POCRepository"
+		namespace="MyAppTest_POC">
+		</codegen>
+		<rootfolder
+		id="27c3e97f-9f6f-4222-8d8c-6782e005b3df"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		click_on_upload_testing_tab.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="e04a0c0a-2fec-4455-b748-2ba7ef9b93f0"
+mode="Global">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="enter_firstname"
+	namespace="MyAppTest_POC.Recording_module.Pages.Test_Database_Page">
+	</codegen>
+	<variables>
+		<var
+		id="937b5be3-07f4-4737-8ded-76a45db28721"
+		name="FirstName">
+			Test First Name
+		</var>
+	</variables>
+	<recorditems>
+		<setvaluerecorditem
+		attrname="Text"
+		enabled="True"
+		optional="False"
+		searchpropertyid="233a2d50-083e-41e4-8ca0-ced9b6f60c4e">
+			<comment>
+			</comment>
+			<bindings>
+				<binding
+				target="AttributeValue"
+				variable="FirstName">
+				</binding>
+			</bindings>
+			<info
+			id="cba83472-38d0-4745-abb5-e3bcfc9f7e62"
+			sourcename="RepositoryEditor">
+				<path>
+					/form[@controlname='RxMainFrame']/?/?/tabpage[@controlname='RxTabStandard']/?/?/text[@accessiblename='First name']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<AttributeValue>
+				yourValue
+			</AttributeValue>
+		</setvaluerecorditem>
+	</recorditems>
+	<repository
+	id="40cfe486-6299-4df9-b31c-bf7e27c698e1"
+	name="MyAppTest_POCRepository"
+	relativepath="..\..\..\MyAppTest_POCRepository.rxrep">
+		<codegen
+		classname="MyAppTest_POCRepository"
+		namespace="MyAppTest_POC">
+		</codegen>
+		<rootfolder
+		id="27c3e97f-9f6f-4222-8d8c-6782e005b3df"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		enter_firstname.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

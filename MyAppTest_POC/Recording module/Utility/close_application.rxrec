@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="4e36adfa-36ca-4105-aef5-e6a6a7b3629f"
+mode="Global">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="close_application"
+	namespace="MyAppTest_POC.Recording_module.Utility">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="16;9"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="42665338-2b59-4868-ad0a-6289a75f2e4d"
+		sx="1059"
+		sy="270"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="fe9ff24b-eb72-4c6e-91d0-e9d520ab3277"
+			sourcename="Recorder">
+				<element
+				capabilities="uiautomation, uiautomationinvoke"
+				dontcache="False"
+				enabled="True"
+				flavor="uia"
+				hasfocus="False"
+				index="3"
+				prefcap="button"
+				rect="1043,261,47,30"
+				role="button"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="pressed"
+					type="System.Boolean">
+						False
+					</attribute>
+					<attribute
+					name="text"
+					type="System.String">
+						Close
+					</attribute>
+					<attribute
+					name="controltype"
+					type="System.String">
+						Button
+					</attribute>
+					<attribute
+					name="iscontentelement"
+					type="System.Boolean">
+						False
+					</attribute>
+					<attribute
+					name="iskeyboardfocusable"
+					type="System.Boolean">
+						False
+					</attribute>
+					<attribute
+					name="ispassword"
+					type="System.Boolean">
+						False
+					</attribute>
+					<attribute
+					name="localizedcontroltype"
+					type="System.String">
+						button
+					</attribute>
+					<attribute
+					name="name"
+					type="System.String">
+						Close
+					</attribute>
+					<attribute
+					name="processid"
+					type="System.Int32">
+						32380
+					</attribute>
+				</element>
+				<path>
+					/form[@controlname='RxMainFrame']/?/?/button[3]
+				</path>
+				<robustPath>
+					/form[@controlname='RxMainFrame']/?/?/button[3]
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="de54db85-c936-49bc-b77d-1f09e3251fd2">
+				/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDABwTFRgVERwYFhgfHRwhKUUtKSYmKVQ8QDJFZFhpZ2JY
+YF9ufJ6GbnWWd19giruLlqOpsbOxa4TC0MGszp6usar/2wBDAR0fHykkKVEtLVGqcmByqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqr/wAARCADeAN4DASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDdS3gQ
+EJDGoPUBQKeY0bdlFO4YbI6j0p2DRg0ARxwxRf6qNE/3VApxRSwYqCy9CRyKdg0YNADfLT5vkX5/
+vcdfrTEt4I1ZY4Y0VvvBVAB+tS4NGDQA0opKkqCV+6cdPpRtXcWwNxGCcc07BowaAIRbW4ZmEEQL
+cMdg5+tNe0iZI0VESNW3FAoweCOn41YwaMGgCMQxCLyhEgj/ALm0Y/KhYYkQIkaKoOQoUAA1Jg0Y
+NAEbwQyAiSJHBOTuUHNL5UeMeWuNu3GO3p9Kfg0YNAESwQoGCRRqH+9hQN31oe3hkIMkMblehZQc
+VLg0YNADJI0lTZIiup7MMimG1tyoUwRFQcgFBgVNg0YNAEfkxeb5vlJ5g/j2jP50CCISmURIJD1c
+KMn8akwaMGgCI28JkMhhjLkYLFRkj60NbwO4d4Y2YDAJUE4qXBowaAGGKMuXKKXI27sc49KYLS2C
+FBbxBW6qEGDU2DRg0ANVVRQqKFUcAAYApiW8MbbkhjVs5yFANS4NGDQBElvCkhdIY1c9WCgE0htL
+ZlCm3iKr0BQYFTYNGDQA6iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo
+ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii
+gAooooAKKKKACiiigAopsSlIkU9VUA06gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA
+CiiigAooooAKKKKACiiigAooooAbk0ZNNooAdk0ZNNpDIobaTg4z+FAD8mjJpiOroGXOD04xTqAF
+yaMmmI6uoZTkHpTqAFyaMmo2kRXVGOGboPWnBgSRzx7UAOyaMmkpKAHZNGTUSzxtEZQ2UHU4p+aA
+HZNGTTFdWztOdpwfrS7huA5yfagB2TRk0x3VFLMcAdadQAuTRk01nVWUE8scCkWVG+6SecZAOM0A
+PyaMmkooAXJoyaSo47iKRgqk5PTKkZ+maAJcmjJprMEUsxwAMmlByAR0NAC5NGTSUm9d+zPzYzj2
+oAoohJjBlkw0e5vnPJ4/LrTJJs28e5yH8vOTIUz+XU1c8xf7w/OjzF/vD86rmAhgJkm3MzcIpA3E
+DJz2pt0rNcJtG4BCSn94ZHFWPMX+8Pzo8xf7w/Oi+twK7TRSSZeUpHt+XDFee/4+1IJM7BcyMg2A
+j5iuT/j04qz5i/3h+dHmL/eH50XAo+aBaxruKtsJBMhT+XU+1XoJRIg5ywA3cdyM0eYv94fnSB0G
+cFRnk0N3AryebK0jxqhCkBSWweOfT1pWnB8xtx2FUx82AM579qseYv8AeH50yPYhY+ZuZjySRRcC
+CKVljaTeSkcnOHLDaQO/erUG7ysuTub5jk9M9qr3txFHErSMxUtgqmOfr7cVD/bNv/cl/If41Mpo
+0jRnJXihWBisd6g7XTDAdj2P9KfNNiYbWwwZRgyEHt/D3HvUf9s2/wDcl/If40f2zb/3JfyH+NHt
+YlfV6v8AKSNIF3gnGZTyZCg6DuKWKZtkTMzEeW5ODnOCKi/tm3/uS/kP8aYNVthKZCJmOMDIHAo9
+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
+			</helperscreenshot>
+		</mouseitem>
+	</recorditems>
+	<repository
+	id="40cfe486-6299-4df9-b31c-bf7e27c698e1"
+	name="MyAppTest_POCRepository"
+	relativepath="..\..\MyAppTest_POCRepository.rxrep">
+		<codegen
+		classname="MyAppTest_POCRepository"
+		namespace="MyAppTest_POC">
+		</codegen>
+		<rootfolder
+		id="27c3e97f-9f6f-4222-8d8c-6782e005b3df"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		close_application.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

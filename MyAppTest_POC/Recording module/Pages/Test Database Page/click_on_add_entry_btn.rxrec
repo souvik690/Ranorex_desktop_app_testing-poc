@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="d0946789-d9fe-4d2c-883c-7f5c30195997"
+mode="Global">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="click_on_add_entry_btn"
+	namespace="MyAppTest_POC.Recording_module.Pages.Test_Database_Page">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="f410856c-314e-498c-9c82-f74d86170925"
+		sx="0"
+		sy="0"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="921af880-0dae-481f-9cbb-0cbe25e25e67"
+			sourcename="RepositoryEditor">
+				<path>
+					/form[@controlname='RxMainFrame']/?/?/tabpage[@controlname='RxTabStandard']/button[@controlname='btnAddPerson']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+		</mouseitem>
+	</recorditems>
+	<repository
+	id="40cfe486-6299-4df9-b31c-bf7e27c698e1"
+	name="MyAppTest_POCRepository"
+	relativepath="..\..\..\MyAppTest_POCRepository.rxrep">
+		<codegen
+		classname="MyAppTest_POCRepository"
+		namespace="MyAppTest_POC">
+		</codegen>
+		<rootfolder
+		id="27c3e97f-9f6f-4222-8d8c-6782e005b3df"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		click_on_add_entry_btn.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

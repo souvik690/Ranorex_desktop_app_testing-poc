@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="ffd276d5-ee37-4193-9259-d3da18d4be9c"
+mode="Global">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="open_application"
+	namespace="MyAppTest_POC.Recording_module.Utility">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<runapprecorditem
+		enabled="True"
+		maximized="False"
+		optional="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<filename>
+				C:\Users\ssantra\OneDrive - Planit Test Management Solutions Pty Ltd\PlanIT Learnings on HUB\Ranorex-12.4.4\RxDemoApp.exe
+			</filename>
+			<args>
+			</args>
+		</runapprecorditem>
+	</recorditems>
+	<repository
+	id="40cfe486-6299-4df9-b31c-bf7e27c698e1"
+	name="MyAppTest_POCRepository"
+	relativepath="..\..\MyAppTest_POCRepository.rxrep">
+		<codegen
+		classname="MyAppTest_POCRepository"
+		namespace="MyAppTest_POC">
+		</codegen>
+		<rootfolder
+		id="27c3e97f-9f6f-4222-8d8c-6782e005b3df"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		open_application.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

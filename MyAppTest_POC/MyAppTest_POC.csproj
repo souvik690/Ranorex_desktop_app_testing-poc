@@ -1,0 +1,753 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectGuid>{8D41F18A-5D80-4352-BD1F-7F76B6CABCA1}</ProjectGuid>
+    <TargetFrameworkProfile />
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>MyAppTest_POC</RootNamespace>
+    <AssemblyName>MyAppTest_POC</AssemblyName>
+    <NoWarn>1591</NoWarn>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <RANOREX_BIN_PATH Condition=" '$(RANOREX_BIN_PATH)' == '' ">$([MSBuild]::GetRegistryValueFromView('HKEY_LOCAL_MACHINE\SOFTWARE\Ranorex\Studio', 'InstallDir', null, RegistryView.Registry64, RegistryView.Registry32))\Bin</RANOREX_BIN_PATH>
+    <RanorexTargetsPath>$(RANOREX_BIN_PATH)\Ranorex.MSBuild.Targets</RanorexTargetsPath>
+    <projectdefaultrepository>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</projectdefaultrepository>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>True</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>$(OutputPath)\$(AssemblyName).xml</DocumentationFile>
+    <DebugSymbols>True</DebugSymbols>
+    <DebugType>Full</DebugType>
+    <Optimize>False</Optimize>
+    <CheckForOverflowUnderflow>True</CheckForOverflowUnderflow>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>$(OutputPath)\$(AssemblyName).xml</DocumentationFile>
+    <DebugSymbols>False</DebugSymbols>
+    <DebugType>None</DebugType>
+    <Optimize>True</Optimize>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Ranorex.Bootstrapper">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Core.Resolver">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Cef">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.ChromeWeb">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Delphi">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.FirefoxWeb">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Flex">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Java">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Mobile">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Msaa">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Office">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Qt">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.RawText">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Sap">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Uia">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Web">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WebDriver">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Win32">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WinForms">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WinForms.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Wpf">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Wpf.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssemblyInfo.cs">
+      <id>1470dce3-64a1-4cce-b0d2-44be9b98667b</id>
+    </Compile>
+    <Compile Include="ClickOnShuffleButton.cs">
+      <BoundTo>63ec43dc-85b7-4491-a500-2a1110cb7712</BoundTo>
+      <DependentUpon>ClickOnShuffleButton.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>f38e9ed5-8048-4afd-bd70-5c99d9754692</id>
+    </Compile>
+    <Compile Include="ClickOnShuffleButton.UserCode.cs">
+      <BoundTo>63ec43dc-85b7-4491-a500-2a1110cb7712</BoundTo>
+      <DependentUpon>ClickOnShuffleButton.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>b78db230-c459-4305-b5f6-67ef1563292b</id>
+    </Compile>
+    <Compile Include="CloseAUT.cs">
+      <BoundTo>75044166-2c08-492f-8caa-0585c45e3d86</BoundTo>
+      <DependentUpon>CloseAUT.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>960db1ab-d0d4-4b0e-b500-7b9842cb211e</id>
+    </Compile>
+    <Compile Include="CloseAUT.UserCode.cs">
+      <BoundTo>75044166-2c08-492f-8caa-0585c45e3d86</BoundTo>
+      <DependentUpon>CloseAUT.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>7330ff12-a8e2-4b97-9e42-999482a2c7f3</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Image Based Automation Page\click_on_show_Imaged_checkbox.cs">
+      <DependentUpon>click_on_show_Imaged_checkbox.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>4af5b860-bf2b-445a-a7d3-9d29e7efc53f</id>
+      <BoundTo>55ab555b-b90f-4fa9-96ed-7a9f8f03288a</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Pages\Image Based Automation Page\click_on_show_Imaged_checkbox.UserCode.cs">
+      <DependentUpon>click_on_show_Imaged_checkbox.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>49b92327-1ac0-43a0-a8a4-539e2f7d4457</id>
+      <BoundTo>55ab555b-b90f-4fa9-96ed-7a9f8f03288a</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Pages\Image Based Automation Page\validate_image.cs">
+      <DependentUpon>validate_image.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>b30e7fbc-1aba-4901-8549-68a7b500cce2</id>
+      <BoundTo>2f946c69-7a93-431d-8281-3ff595512e45</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Pages\Image Based Automation Page\validate_image.UserCode.cs">
+      <DependentUpon>validate_image.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>7db4e68f-0c7f-413d-bd01-7f19b2ba335c</id>
+      <BoundTo>2f946c69-7a93-431d-8281-3ff595512e45</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Pages\Introduction Page\click_on_reset_button.cs">
+      <BoundTo>67f53a49-a9d5-4d0d-8664-2b436f75f11d</BoundTo>
+      <DependentUpon>click_on_reset_button.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>c987136f-ac21-403c-82ae-88f4817842ff</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Introduction Page\click_on_reset_button.UserCode.cs">
+      <BoundTo>67f53a49-a9d5-4d0d-8664-2b436f75f11d</BoundTo>
+      <DependentUpon>click_on_reset_button.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>a042b0da-5fed-4cbe-a2e7-96555152e031</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Introduction Page\click_on_submit_button.cs">
+      <BoundTo>1416a7d2-519b-471b-b262-f8a2ea0c1381</BoundTo>
+      <DependentUpon>click_on_submit_button.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>a665fe69-691b-4517-8505-4104d1eb56ac</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Introduction Page\click_on_submit_button.UserCode.cs">
+      <BoundTo>1416a7d2-519b-471b-b262-f8a2ea0c1381</BoundTo>
+      <DependentUpon>click_on_submit_button.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>20ac282e-5f23-442a-9e53-a063a09e5d37</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Introduction Page\enter_name.cs">
+      <BoundTo>7097d22a-feaf-4deb-b0b3-e51faa038644</BoundTo>
+      <DependentUpon>enter_name.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>04b83fbd-a41e-4380-86a8-e4f94f2a8ebd</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Introduction Page\enter_name.UserCode.cs">
+      <BoundTo>7097d22a-feaf-4deb-b0b3-e51faa038644</BoundTo>
+      <DependentUpon>enter_name.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>b3c3beaa-06ad-4f56-80ce-219c882caffd</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Introduction Page\validate_welcome_message.cs">
+      <BoundTo>6cb4ff18-28e9-4b4e-873a-67e33ea0941d</BoundTo>
+      <DependentUpon>validate_welcome_message.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>ad878c96-1819-43b3-a11f-21f7db4a1823</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Introduction Page\validate_welcome_message.UserCode.cs">
+      <BoundTo>6cb4ff18-28e9-4b4e-873a-67e33ea0941d</BoundTo>
+      <DependentUpon>validate_welcome_message.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>21eb460b-5162-4b84-81a7-7353d4bd07f1</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\click_on_add_entry_btn.cs">
+      <BoundTo>d0471bcf-e800-42ed-9e02-4f8e4d61bd4e</BoundTo>
+      <DependentUpon>click_on_add_entry_btn.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>fbaa5459-5841-48b9-b5f7-73d99cda0a12</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\click_on_add_entry_btn.UserCode.cs">
+      <BoundTo>d0471bcf-e800-42ed-9e02-4f8e4d61bd4e</BoundTo>
+      <DependentUpon>click_on_add_entry_btn.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>7046e11d-2e97-444d-b6ee-cef608c07031</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\click_on_delete_entry_btn.cs">
+      <BoundTo>cf99f00c-976b-42cc-a07a-37b7c6ee4ec4</BoundTo>
+      <DependentUpon>click_on_delete_entry_btn.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>e375246e-f471-45cb-b80f-7dcd9e51bfec</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\click_on_delete_entry_btn.UserCode.cs">
+      <BoundTo>cf99f00c-976b-42cc-a07a-37b7c6ee4ec4</BoundTo>
+      <DependentUpon>click_on_delete_entry_btn.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>5ccf4d54-99dc-4eb2-914f-a47f6e60bfd1</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\enter_age.cs">
+      <BoundTo>811c9b82-f989-47ab-b800-153c8c73307c</BoundTo>
+      <DependentUpon>enter_age.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>220cf5d7-ba3f-4c9c-ac3e-b8420c2dabed</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\enter_age.UserCode.cs">
+      <BoundTo>811c9b82-f989-47ab-b800-153c8c73307c</BoundTo>
+      <DependentUpon>enter_age.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>256b01a6-bab5-490f-ba8c-e5f34eb2bbc6</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\enter_firstname.cs">
+      <BoundTo>0f43eacc-84dc-4210-a0ad-cf7a707120dd</BoundTo>
+      <DependentUpon>enter_firstname.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>9478fe09-0ea9-4956-ae31-f54839593255</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\enter_firstname.UserCode.cs">
+      <BoundTo>0f43eacc-84dc-4210-a0ad-cf7a707120dd</BoundTo>
+      <DependentUpon>enter_firstname.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>7256cf1b-f129-49cb-b7f1-34070107ff73</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\enter_lastname.cs">
+      <BoundTo>20e3aa09-9ba9-4aa0-a3f5-3a7794cbae01</BoundTo>
+      <DependentUpon>enter_lastname.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>ba809985-7907-4e81-992e-cf443bf9e90e</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\enter_lastname.UserCode.cs">
+      <BoundTo>20e3aa09-9ba9-4aa0-a3f5-3a7794cbae01</BoundTo>
+      <DependentUpon>enter_lastname.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>1f4f104d-b81a-48d2-95ce-2d281cf45ac1</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\select_department.cs">
+      <BoundTo>038e9b47-a24f-41ba-b9b4-1509def2ee3f</BoundTo>
+      <DependentUpon>select_department.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>80a0f47e-9fc5-4e82-bcad-45faabbbd6cb</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\select_department.UserCode.cs">
+      <BoundTo>038e9b47-a24f-41ba-b9b4-1509def2ee3f</BoundTo>
+      <DependentUpon>select_department.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>07ebfd59-cd15-4017-bb17-ff2a9f8acbdc</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\select_gender.cs">
+      <BoundTo>641d08cc-db2f-4366-8c3a-3a6d17474b18</BoundTo>
+      <DependentUpon>select_gender.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>5b3011c8-695c-4cb0-b44c-111069f277c4</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\select_gender.UserCode.cs">
+      <BoundTo>641d08cc-db2f-4366-8c3a-3a6d17474b18</BoundTo>
+      <DependentUpon>select_gender.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>b4e9c904-dbfd-4902-ab53-cb25abe570a3</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\select_the_entry.cs">
+      <BoundTo>2b2f470f-6b03-4e65-933c-491cb65b54c2</BoundTo>
+      <DependentUpon>select_the_entry.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>eacbafed-bfd8-4715-a6e2-8b14170ac7d8</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\select_the_entry.UserCode.cs">
+      <BoundTo>2b2f470f-6b03-4e65-933c-491cb65b54c2</BoundTo>
+      <DependentUpon>select_the_entry.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>c69c6f8c-81c9-4556-a5f4-4bf2285dc1ed</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\validate_no_of_entry.cs">
+      <BoundTo>23eedbe5-61ab-41cf-be2e-3f04b1a6033d</BoundTo>
+      <DependentUpon>validate_no_of_entry.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>788f2a9a-de12-4973-a221-2ce7e627c452</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Test Database Page\validate_no_of_entry.UserCode.cs">
+      <BoundTo>23eedbe5-61ab-41cf-be2e-3f04b1a6033d</BoundTo>
+      <DependentUpon>validate_no_of_entry.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>6effd151-c335-4665-8524-f5d65cb387b3</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Ul Element Test Area Page\get_the_name_after_shuffle.cs">
+      <DependentUpon>Get_the_name_after_shuffle.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>9e8f6452-c816-49ea-9c88-46beb777bda2</id>
+      <BoundTo>28ebe221-a06a-41e8-a8ea-2e4c92487d63</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Pages\Ul Element Test Area Page\get_the_name_after_shuffle.UserCode.cs">
+      <DependentUpon>Get_the_name_after_shuffle.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>de54365c-9a14-416e-9f75-af5115c67757</id>
+      <BoundTo>28ebe221-a06a-41e8-a8ea-2e4c92487d63</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Pages\Ul Element Test Area Page\validate_shuffle_button_tooltip_value.cs">
+      <BoundTo>8dbd0a22-e457-4700-86f5-101237b97d05</BoundTo>
+      <DependentUpon>validate_shuffle_button_tooltip_value.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>48911f47-dffc-45d1-9f93-9f6ee477495f</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Ul Element Test Area Page\validate_shuffle_button_tooltip_value.UserCode.cs">
+      <BoundTo>8dbd0a22-e457-4700-86f5-101237b97d05</BoundTo>
+      <DependentUpon>validate_shuffle_button_tooltip_value.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>75c3fd78-f5a1-470c-9c46-1a84f0da94f3</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Upload Testing Page\click_on_reset_upload_btn.cs">
+      <BoundTo>5bd6cdf5-788a-46fe-9b9a-9a8bcaa30552</BoundTo>
+      <DependentUpon>click_on_reset_upload_btn.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>645ccbb3-51c8-4d14-9f88-b363403eca4a</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Upload Testing Page\click_on_reset_upload_btn.UserCode.cs">
+      <BoundTo>5bd6cdf5-788a-46fe-9b9a-9a8bcaa30552</BoundTo>
+      <DependentUpon>click_on_reset_upload_btn.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>bee697e6-1317-47b2-9667-e5168252a475</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Upload Testing Page\click_on_start_file_upload_button.cs">
+      <BoundTo>67325b40-5ea8-436c-a2f6-374571466a13</BoundTo>
+      <DependentUpon>click_on_start_file_upload_button.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>fb653e9d-e11e-4392-826d-90204a418db8</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Upload Testing Page\click_on_start_file_upload_button.UserCode.cs">
+      <BoundTo>67325b40-5ea8-436c-a2f6-374571466a13</BoundTo>
+      <DependentUpon>click_on_start_file_upload_button.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>b85a178c-5e5e-4c9a-8a4d-d919fae69a71</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Upload Testing Page\select_upload_speed.cs">
+      <BoundTo>60e96f50-853b-4e03-b639-05f239db0b65</BoundTo>
+      <DependentUpon>select_upload_speed.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>7c164cde-c2f3-41df-9af7-b4c3aaaa0e15</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Upload Testing Page\select_upload_speed.UserCode.cs">
+      <BoundTo>60e96f50-853b-4e03-b639-05f239db0b65</BoundTo>
+      <DependentUpon>select_upload_speed.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>0ab4e6f0-f266-4f0c-9d54-e0ba2dcface6</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Upload Testing Page\uploaded_text_validation.cs">
+      <BoundTo>c52cf5ec-96c5-4ef4-bf1f-8307ae1ea4d6</BoundTo>
+      <DependentUpon>uploaded_text_validation.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>511e64cb-ba31-406f-bf63-859f45d5a803</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Upload Testing Page\uploaded_text_validation.UserCode.cs">
+      <BoundTo>c52cf5ec-96c5-4ef4-bf1f-8307ae1ea4d6</BoundTo>
+      <DependentUpon>uploaded_text_validation.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>44cf6696-02f0-4f5e-9e55-66b4ccdb2d76</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Upload Testing Page\upload_percentage_validation.cs">
+      <BoundTo>cb9f6223-6dba-4ddc-b791-9babfc3aa4b0</BoundTo>
+      <DependentUpon>upload_percentage_validation.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>e3eb2889-6fce-42bc-839e-379dcee5d9b1</id>
+    </Compile>
+    <Compile Include="Recording module\Pages\Upload Testing Page\upload_percentage_validation.UserCode.cs">
+      <BoundTo>cb9f6223-6dba-4ddc-b791-9babfc3aa4b0</BoundTo>
+      <DependentUpon>upload_percentage_validation.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>9823cd61-0823-4703-bc16-95ac943ac81e</id>
+    </Compile>
+    <Compile Include="Recording module\Tabs\click_on_test_database_tab.cs">
+      <BoundTo>2a0ab647-d668-4451-af57-217e23bd6f5a</BoundTo>
+      <DependentUpon>click_on_test_database_tab.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>1b0c8d21-0a6d-4a77-ae32-22139d490027</id>
+    </Compile>
+    <Compile Include="Recording module\Tabs\click_on_test_database_tab.UserCode.cs">
+      <BoundTo>2a0ab647-d668-4451-af57-217e23bd6f5a</BoundTo>
+      <DependentUpon>click_on_test_database_tab.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>2c02db88-bbd0-4431-8f68-7dcad32bd362</id>
+    </Compile>
+    <Compile Include="Recording module\Tabs\click_on_upload_testing_tab.cs">
+      <DependentUpon>click_on_upload_testing_tab.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>421d8e56-fbe8-4136-a8b9-c336a961377a</id>
+      <BoundTo>4ace3ebe-bb8c-4b5e-bde5-4443185217dc</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Tabs\click_on_upload_testing_tab.UserCode.cs">
+      <DependentUpon>click_on_upload_testing_tab.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>0375a298-15b8-41a0-895c-81cbe7afca04</id>
+      <BoundTo>4ace3ebe-bb8c-4b5e-bde5-4443185217dc</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Tabs\click_on_introduction_tab.cs">
+      <DependentUpon>click_on_introduction_tab.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>299bb6a3-4e6a-4c82-84c6-38ab62813706</id>
+      <BoundTo>d140feb0-c62f-4b3b-93eb-15752e7f78c0</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Tabs\click_on_introduction_tab.UserCode.cs">
+      <DependentUpon>click_on_introduction_tab.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>5e706748-2baf-4feb-b53a-512ca9f57f07</id>
+      <BoundTo>d140feb0-c62f-4b3b-93eb-15752e7f78c0</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Tabs\click_on_Image_based_validation_tab.cs">
+      <DependentUpon>click_on_Image_based_validation_tab.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>919ddc9c-2b44-422b-b405-6863120def1f</id>
+      <BoundTo>42988648-3f1a-4523-b9e7-cb436492a087</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Tabs\click_on_Image_based_validation_tab.UserCode.cs">
+      <DependentUpon>click_on_Image_based_validation_tab.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>b6a810ed-57ac-4ac7-a221-2f0c7a402621</id>
+      <BoundTo>42988648-3f1a-4523-b9e7-cb436492a087</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Tabs\click_on_ui_element_test_area_tab.cs">
+      <DependentUpon>click_on_ui_element_test_area_tab.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>ff0156b3-f17d-41f1-8f8c-3c55f9149ecd</id>
+      <BoundTo>839a2db7-0af5-4342-aa00-d6d6b84d0581</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Tabs\click_on_ui_element_test_area_tab.UserCode.cs">
+      <DependentUpon>click_on_ui_element_test_area_tab.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>92336276-0b23-4fc6-bc8b-4fc600ebb4ab</id>
+      <BoundTo>839a2db7-0af5-4342-aa00-d6d6b84d0581</BoundTo>
+    </Compile>
+    <Compile Include="Recording module\Utility\close_application.cs">
+      <BoundTo>1040b725-492e-46d6-9186-6be6e8a099e4</BoundTo>
+      <DependentUpon>close_application.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>3c39a2d0-6d5d-4666-94c8-8d00dd28f6e3</id>
+    </Compile>
+    <Compile Include="Recording module\Utility\close_application.UserCode.cs">
+      <BoundTo>1040b725-492e-46d6-9186-6be6e8a099e4</BoundTo>
+      <DependentUpon>close_application.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>a74f0b2c-7072-4fcd-8e56-6cfe1afb91cf</id>
+    </Compile>
+    <Compile Include="MyAppTest_POCRepository.cs">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <DependentUpon>MyAppTest_POCRepository.rxrep</DependentUpon>
+      <RepositoryCode>true</RepositoryCode>
+      <id>1ab8705a-aa5f-44df-bd21-751025fb3a9d</id>
+    </Compile>
+    <Compile Include="Program.cs">
+      <id>f39801d6-4b64-4591-8266-ff8adaccb9d1</id>
+    </Compile>
+    <Compile Include="Recording module\Utility\open_application.cs">
+      <BoundTo>810c5d2f-ff0d-4966-9171-9d02802b3845</BoundTo>
+      <DependentUpon>open_application.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>ca6c7f4f-5c23-4681-a86d-56fe01d070fe</id>
+    </Compile>
+    <Compile Include="Recording module\Utility\open_application.UserCode.cs">
+      <BoundTo>810c5d2f-ff0d-4966-9171-9d02802b3845</BoundTo>
+      <DependentUpon>open_application.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>aa639e9f-80ff-40b7-b0e9-3a8aa99f88fc</id>
+    </Compile>
+    <Compile Include="TestDataBasePage.cs">
+      <BoundTo>43d2c763-c909-42f5-8ee1-485f4f845559</BoundTo>
+      <DependentUpon>TestDataBasePage.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>179f67fc-353a-4913-a3e9-2236d3bc6378</id>
+    </Compile>
+    <Compile Include="TestDataBasePage.UserCode.cs">
+      <BoundTo>43d2c763-c909-42f5-8ee1-485f4f845559</BoundTo>
+      <DependentUpon>TestDataBasePage.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>f71cf21a-2d55-4913-91c0-49e98e711b7b</id>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <id>dbdabbe2-cfa6-4a5c-9603-cca4cf280fcc</id>
+    </None>
+    <None Include="ClickOnShuffleButton.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>63ec43dc-85b7-4491-a500-2a1110cb7712</id>
+      <recordtableid>fc920b82-ea4f-4828-8c1a-16733ce9ccd5</recordtableid>
+    </None>
+    <None Include="CloseAUT.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>75044166-2c08-492f-8caa-0585c45e3d86</id>
+      <recordtableid>8fcb682f-43af-4720-9e2c-3da691658ab1</recordtableid>
+    </None>
+    <Content Include="MyAppTest_POC.rxsqc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>7c534650-9627-40b7-8cd7-484158a9b64c</id>
+    </Content>
+    <None Include="Recording module\Pages\Image Based Automation Page\click_on_show_Imaged_checkbox.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>55ab555b-b90f-4fa9-96ed-7a9f8f03288a</id>
+      <recordtableid>dcd1d8b7-159d-44cc-b056-c683fb9c04ac</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Image Based Automation Page\validate_image.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>2f946c69-7a93-431d-8281-3ff595512e45</id>
+      <recordtableid>83a5e8a5-d677-4caa-939b-c9c66e7cde87</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Introduction Page\click_on_reset_button.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>67f53a49-a9d5-4d0d-8664-2b436f75f11d</id>
+      <recordtableid>d2583b43-6435-49bc-bf55-c64ef454f05a</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Introduction Page\click_on_submit_button.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>1416a7d2-519b-471b-b262-f8a2ea0c1381</id>
+      <recordtableid>899c3d91-7ab5-4c52-8737-eaeab2cade64</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Introduction Page\enter_name.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>7097d22a-feaf-4deb-b0b3-e51faa038644</id>
+      <recordtableid>bcd6fc4e-adb5-4360-bf94-977b6d875026</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Introduction Page\validate_welcome_message.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>6cb4ff18-28e9-4b4e-873a-67e33ea0941d</id>
+      <recordtableid>8ec5fd18-3434-4968-b178-6a0e27f4a41a</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Test Database Page\click_on_add_entry_btn.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>d0471bcf-e800-42ed-9e02-4f8e4d61bd4e</id>
+      <recordtableid>d0946789-d9fe-4d2c-883c-7f5c30195997</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Test Database Page\click_on_delete_entry_btn.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>cf99f00c-976b-42cc-a07a-37b7c6ee4ec4</id>
+      <recordtableid>cda8ff38-299a-48c0-b922-1be30b590ddb</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Test Database Page\enter_age.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>811c9b82-f989-47ab-b800-153c8c73307c</id>
+      <recordtableid>79bc440d-9796-40d1-997c-2bd3280eb35a</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Test Database Page\enter_firstname.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>0f43eacc-84dc-4210-a0ad-cf7a707120dd</id>
+      <recordtableid>e04a0c0a-2fec-4455-b748-2ba7ef9b93f0</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Test Database Page\enter_lastname.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>20e3aa09-9ba9-4aa0-a3f5-3a7794cbae01</id>
+      <recordtableid>aa91a520-90c9-4847-b9ac-8fb9cdc939ed</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Test Database Page\select_department.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>038e9b47-a24f-41ba-b9b4-1509def2ee3f</id>
+      <recordtableid>661cd57f-8a8c-45e3-bc01-215b84409015</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Test Database Page\select_gender.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>641d08cc-db2f-4366-8c3a-3a6d17474b18</id>
+      <recordtableid>27d9db17-858a-4937-99e8-9caa98186955</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Test Database Page\select_the_entry.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>2b2f470f-6b03-4e65-933c-491cb65b54c2</id>
+      <recordtableid>07e0afa2-83b3-4448-a072-591eb2c6d7dd</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Test Database Page\validate_no_of_entry.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>23eedbe5-61ab-41cf-be2e-3f04b1a6033d</id>
+      <recordtableid>c2bdfa18-d667-4c43-bff4-d31d0d0d19db</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Ul Element Test Area Page\Get_the_name_after_shuffle.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>28ebe221-a06a-41e8-a8ea-2e4c92487d63</id>
+      <recordtableid>626a8ac4-7fb4-4ca5-b874-4c32632c641f</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Ul Element Test Area Page\validate_shuffle_button_tooltip_value.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>8dbd0a22-e457-4700-86f5-101237b97d05</id>
+      <recordtableid>23188561-b21f-43e6-8053-dcc6ce8a9f90</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Upload Testing Page\click_on_reset_upload_btn.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>5bd6cdf5-788a-46fe-9b9a-9a8bcaa30552</id>
+      <recordtableid>1de558bc-5587-4b14-8ae9-8302b996618d</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Upload Testing Page\click_on_start_file_upload_button.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>67325b40-5ea8-436c-a2f6-374571466a13</id>
+      <recordtableid>f34794f1-9648-4c84-9792-e475f6fb3151</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Upload Testing Page\select_upload_speed.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>60e96f50-853b-4e03-b639-05f239db0b65</id>
+      <recordtableid>8f8c4e2e-b1cc-4828-af30-23d9f2fc6c83</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Upload Testing Page\uploaded_text_validation.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>c52cf5ec-96c5-4ef4-bf1f-8307ae1ea4d6</id>
+      <recordtableid>cbf2be64-3ceb-47ed-b578-27aebc0b08e5</recordtableid>
+    </None>
+    <None Include="Recording module\Pages\Upload Testing Page\upload_percentage_validation.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>cb9f6223-6dba-4ddc-b791-9babfc3aa4b0</id>
+      <recordtableid>c274b7d5-3ff9-4c43-a171-7dcc2237cca7</recordtableid>
+    </None>
+    <None Include="Recording module\Tabs\click_on_test_database_tab.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>2a0ab647-d668-4451-af57-217e23bd6f5a</id>
+      <recordtableid>bbebb873-dc5c-4e29-a834-022ad3aa2220</recordtableid>
+    </None>
+    <None Include="Recording module\Tabs\click_on_upload_testing_tab.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>4ace3ebe-bb8c-4b5e-bde5-4443185217dc</id>
+      <recordtableid>9123f10d-0484-4278-b7c0-0e3b1eeec759</recordtableid>
+    </None>
+    <None Include="Recording module\Tabs\click_on_introduction_tab.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>d140feb0-c62f-4b3b-93eb-15752e7f78c0</id>
+      <recordtableid>b144d4d6-ca15-4f0a-afe8-331f6308196f</recordtableid>
+    </None>
+    <None Include="Recording module\Tabs\click_on_Image_based_validation_tab.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>42988648-3f1a-4523-b9e7-cb436492a087</id>
+      <recordtableid>5ffbff16-a659-4aef-b968-9e8c2543ad17</recordtableid>
+    </None>
+    <None Include="Recording module\Tabs\click_on_ui_element_test_area_tab.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>839a2db7-0af5-4342-aa00-d6d6b84d0581</id>
+      <recordtableid>c624a9c6-360d-4410-b5d2-dde0a3a05c48</recordtableid>
+    </None>
+    <None Include="Recording module\Utility\close_application.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>1040b725-492e-46d6-9186-6be6e8a099e4</id>
+      <recordtableid>4e36adfa-36ca-4105-aef5-e6a6a7b3629f</recordtableid>
+    </None>
+    <None Include="MyAppTest_POCRepository.rximg">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <DependentUpon>MyAppTest_POCRepository.rxrep</DependentUpon>
+      <imageblob>true</imageblob>
+      <id>c3c79815-0689-4514-8145-25e56ebcf47f</id>
+    </None>
+    <None Include="MyAppTest_POCRepository.rxrep">
+      <id>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</id>
+      <repoid>40cfe486-6299-4df9-b31c-bf7e27c698e1</repoid>
+      <reporootid>27c3e97f-9f6f-4222-8d8c-6782e005b3df</reporootid>
+    </None>
+    <Content Include="TestCase_2__DataSource.csv">
+      <Link>TestCase_2__DataSource.csv</Link>
+      <BoundTo>caca7553-c5d8-4b96-84a8-806100225fab</BoundTo>
+      <DependentUpon>MyAppTest_POC.rxtst</DependentUpon>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <id>c22102a5-21a7-4f1c-b6f0-586d6c309ae2</id>
+    </Content>
+    <None Include="Recording module\Utility\open_application.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>810c5d2f-ff0d-4966-9171-9d02802b3845</id>
+      <recordtableid>ffd276d5-ee37-4193-9259-d3da18d4be9c</recordtableid>
+    </None>
+    <None Include="TestDataBasePage.rxrec">
+      <BoundTo>e97d7879-fd39-4d36-ae26-ea9aa3c3828e</BoundTo>
+      <id>43d2c763-c909-42f5-8ee1-485f4f845559</id>
+      <recordtableid>51219bfe-a43a-4912-b236-f23c16f05803</recordtableid>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="MyAppTest_POC.rxtmg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>9141b01d-c5ae-4bce-bc1f-a6f241d384e7</id>
+    </Content>
+    <Content Include="MyAppTest_POC.rxtst">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>caca7553-c5d8-4b96-84a8-806100225fab</id>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Code modules">
+      <id>bad3f4bc-3964-4c9a-adc4-313084564675</id>
+    </Folder>
+    <Folder Include="Recording module">
+      <id>4fcb73b5-7acd-43c5-8071-3dfe07c82c44</id>
+    </Folder>
+    <Folder Include="Recording module\Pages\Introduction Page">
+      <id>b0513c8b-9f9c-4943-92b4-2979f83d2da8</id>
+    </Folder>
+    <Folder Include="Recording module\Pages\Image Based Automation Page">
+      <id>916dba44-2ef2-4c63-a933-dadd968e6b73</id>
+    </Folder>
+    <Folder Include="Recording module\Pages\Ul Element Test Area Page">
+      <id>ca17023b-7c9d-4ee0-aa98-00cba68a5d8f</id>
+    </Folder>
+    <Folder Include="Recording module\Pages\Test Database Page">
+      <id>08bfedca-b85f-4faa-af7a-ed9a23c28f2c</id>
+    </Folder>
+    <Folder Include="Recording module\Utility">
+      <id>129c8e41-d92a-476d-bb56-1166007e4494</id>
+    </Folder>
+    <Folder Include="Recording module\Pages">
+      <id>cd08d6d4-4d15-4b90-b13c-cea12278ab99</id>
+    </Folder>
+    <Folder Include="Recording module\Pages\Upload Testing Page">
+      <id>e31ab4bc-3076-41aa-852c-914d8b20b181</id>
+    </Folder>
+    <Folder Include="Recording module\Tabs">
+      <id>8f77efcf-92a6-436e-a117-e58bc37326d6</id>
+    </Folder>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(RanorexTargetsPath)" Condition="Exists('$(RanorexTargetsPath)')" />
+</Project>

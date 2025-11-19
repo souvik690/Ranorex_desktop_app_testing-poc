@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<modulegroupdoc>
+  <testsuiteentryhierarchy>
+    <flatlistofchildren>
+      <modulegroups
+      name="MyAppTest_POC"
+      id="5a5717f5-8a39-4eb8-a13d-28518a97cba8"/>
+    </flatlistofchildren>
+    <childhierarchy>
+      <modulegroups
+      name="MyAppTest_POC"
+      id="5a5717f5-8a39-4eb8-a13d-28518a97cba8"/>
+    </childhierarchy>
+  </testsuiteentryhierarchy>
+</modulegroupdoc>

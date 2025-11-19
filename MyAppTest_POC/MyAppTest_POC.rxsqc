@@ -1,0 +1,7 @@
+[
+  {
+    "Enabled": "True",
+    "TestSuite": "MyAppTest_POC",
+    "RunConfig": "TestRun"
+  }
+]
